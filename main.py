@@ -19,7 +19,7 @@ for s in range(32):
  a-=f in(0,7)
  a+=8*(r==0 and f in(2,6))+4*(r==0 and f==4)
  MA[s]=a;c=min(f,7-f)+min(r,7-r);KG[s]=3*c-6
-MATE=100000;CAP=8000;NOD=0;BM=None
+MATE=100000;CAP=12000;NOD=0;BM=None
 TT={};KL=[0]*256;HI=[0]*2048
 def cr(sd,to):return sd==0 and to>27 or sd==1 and to<4
 class Ab(Exception):pass
@@ -83,6 +83,7 @@ def srch(B,W,K,sd,dep,al,be,pl):
  if dep<=0:
   if not cp:return ev(B,W,K,sd)
   mv=cp
+ if len(mv)==1:dep+=1
  tt=e[3]if e else 0
  def key(m):
   p=pk(m);v=(m[2].bit_count()+(m[2]&K).bit_count()*2)*100
