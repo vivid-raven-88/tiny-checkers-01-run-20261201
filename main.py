@@ -28,7 +28,7 @@ def ev(B,W,K,sd):
  while m:
   l=m&-m;q=l.bit_length()-1;m^=l;n+=1
   v=1 if B>>q&1 else-1;t=q if v>0 else 31-q
-  s+=v*(300+KG[t]if K>>q&1 else 100+MA[t])
+  s+=v*(130+KG[t]if K>>q&1 else 100+MA[t])
  s+=s*(24-n)//128
  return s if sd==0 else -s
 def jn(st,s,kg,sd,oc,th,tk,ph,mv):
